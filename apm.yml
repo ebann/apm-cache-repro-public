@@ -1,0 +1,11 @@
+name: cache-repro-root
+version: 0.1.0
+description: Minimal APM package used as a whole-repo dependency fixture.
+author: apm-cache-repro
+license: MIT
+
+dependencies:
+  apm: []
+  mcp: []
+
+scripts: {}
